@@ -93,6 +93,7 @@ class StopListAdapter(private var context:Context, public var stops:MutableList<
 		holder.icon.scaleY - 0.8;
 
 		holder.nameField.text = stop.name ?: "NULL"
+
 		holder.idField.text = String.format("Code: %s", stop.code ?: "NULL")
 		holder.linesField.text = String.format("Lines: %s", stop.linesFormatted() ?: "NULL")
 

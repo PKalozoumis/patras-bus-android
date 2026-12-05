@@ -35,16 +35,16 @@ class Stop(stop: JsonNode): Serializable {
 
 			if (!json.isEmpty)
 			{
-				Log.d("PVLN", "I remember you're FAVORITE STOPS");
-				Log.d("PVLN", mapper.writeValueAsString(json));
+				Log.d("KABUURIS", "I remember you're FAVORITE STOPS");
+				Log.d("KABUURIS", mapper.writeValueAsString(json));
 
 				isFavoritePrivate = json[code]?.asBoolean() ?: false;
-				Log.d("PVLN", String.format("Stop: %s Favorite Status: %b", code, isFavoritePrivate!!));
+				Log.d("KABUURIS", String.format("Stop: %s Favorite Status: %b", code, isFavoritePrivate!!));
 				return isFavoritePrivate!!;
 			}
 			else
 			{
-				Log.d("PVLN", "I remember nothing. Welcome to your first playthrough!");
+				Log.d("KABUURIS", "I remember nothing. Welcome to your first playthrough!");
 				isFavoritePrivate = false
 				return isFavoritePrivate!!;
 			}

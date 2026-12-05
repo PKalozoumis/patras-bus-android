@@ -62,6 +62,7 @@ import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextDecoration
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.zIndex
@@ -314,7 +315,7 @@ fun ListItem(entry: ListEntry, modifier: Modifier = Modifier) {
 
 			horizontalAlignment = Alignment.Start,
 		){
-			Text(entry.lineName, fontSize = 14.sp, color = MaterialTheme.colorScheme.onSecondaryContainer)
+			Text(entry.lineName, fontSize = 14.sp, color = MaterialTheme.colorScheme.onSecondaryContainer, maxLines = 1, overflow = TextOverflow.Ellipsis)
 			Text("${"%02d".format(entry.min)}:${"%02d".format(entry.sec)}",
 				color = MaterialTheme.colorScheme.onSecondaryContainer,
 				modifier = modifier
